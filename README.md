@@ -12,8 +12,12 @@
 <p align="center">
   <a href="./README_CN.md">简体中文</a> ·
   <a href="https://github.com/YingxiaYE/GlassMemo/releases">Download Releases</a> ·
-  <a href="./assets/demo-en.mp4">Demo Video (EN)</a> ·
-  <a href="./assets/demo-zh.mp4">演示视频 (中文)</a>
+  <a href="./assets/demo-en.mp4">HD Video (EN)</a> ·
+  <a href="./assets/demo-zh.mp4">高清视频 (中文)</a>
+</p>
+
+<p align="center">
+  <img src="./assets/demo-en.gif" alt="GlassMemo Feature Overview" width="840" />
 </p>
 
 ---
